@@ -1,2 +1,1 @@
-
-print(type(data))
+  # global a

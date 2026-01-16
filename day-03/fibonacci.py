@@ -3,7 +3,7 @@ Docstring for day-03.fibonacci
 step - 1: input: 0 1
         : output: 0 1 1 2 3 5 8 13
 
-step - 2: list,expand, join()
+step - 2: list,expand, join().map()
 
 step - 3: take a list with 2 element [0,1]
         : number of fibonacci series

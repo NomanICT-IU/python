@@ -1,9 +1,6 @@
-function print(inp) {
-  console.log(inp);
-}
+var name = "tom";
 
-function multiplyByFive(n) {
-  return n * 5;
+function sayName() {
+  console.log(this.name);
 }
-
-print(multiplyByFive(10)); // output uses as input
+sayName()
